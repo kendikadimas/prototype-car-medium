@@ -40,11 +40,21 @@
             scroll-behavior: smooth;
         }
 
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            position: relative;
+        }
+
         body {
             background-color: var(--white);
             color: var(--gray-800);
             line-height: 1.6;
-            overflow-x: hidden;
+        }
+
+        section {
+            overflow: hidden;
+            position: relative;
         }
 
         /* Utility Classes */
@@ -1157,7 +1167,6 @@
                         </div>
                     </div>
                 </div>
-            </div>     </div>
             </div>
         </div>
     </section>
